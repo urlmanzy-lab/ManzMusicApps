@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="92" fill="#050505"/>
+<path d="M40 170 L105 80 L190 132 L256 35 L322 132 L407 80 L472 170 L430 230 L482 285 L430 342 L470 420 L350 410 L256 480 L162 410 L42 420 L82 342 L30 285 L82 230 Z" fill="#161616" stroke="#aaa" stroke-width="12" stroke-linejoin="miter"/>
+<text x="256" y="235" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="120" font-weight="900" fill="#fff" stroke="#050505" stroke-width="12" paint-order="stroke">MANZ</text>
+<text x="256" y="355" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="105" font-weight="900" fill="#eee" stroke="#050505" stroke-width="12" paint-order="stroke">MUSIC</text>
+</svg>
